@@ -335,4 +335,4 @@ function start() {
   createBot();
 }
 
-start();
+start(True);
